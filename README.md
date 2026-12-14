@@ -13,6 +13,7 @@ Sayem Khan's personal site: https://skhan61.github.io
 | About (`/`) | `index.md` | Edit the Markdown. The front matter (`layout: about`, `title`) gives the big name heading. |
 | CV (`/cv/`) | `cv.md` | Automatic: each release of [skhan61/career](https://github.com/skhan61/career) pushes `assets/cv/sayem_khan_cv.pdf` and `_includes/cv-body.html`. Never edit those two by hand. |
 | Blog (`/blog/`) | `_posts/YYYY-MM-DD-slug.md` | Add a post and push. The list shows "No posts yet." while there are none. |
+| বাংলা (`/bangla/`) | `bangla.md`, posts with `categories: [bangla]` | Lists only the Bangla posts (Hydejack `list` layout picks the category by `slug`). The Bangla essays are generated, not hand-edited: their text and builder live outside this repo, and the builder writes `_posts/*.html`. |
 | Sidebar text, menu, social links | `_config.yml` (`title`, `tagline`, `menu`), `_data/authors.yml` | Edit and push. |
 | Colors | `_config.yml`: `accent_image` (sidebar background and art), `accent_color` (links), `theme_color`, `background_color` | |
 | Icons | `assets/icons/` (`icon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-*.png`), `/favicon.ico`; `_config.yml` `favicon`, `apple_touch_icon`; the SVG icon is linked in `_includes/my-head.html` | |
@@ -25,7 +26,8 @@ _config.yml            site and Hydejack settings
 _data/                 author, social links, strings
 _includes/my-head.html extra <head> tags (SVG icon)
 _includes/cv-body.html CV as HTML (written by skhan61/career)
-index.md  cv.md  blog/ pages
+index.md  cv.md  blog/  bangla.md  pages
+_posts/                blog posts
 assets/cv/             CV PDF (written by skhan61/career)
 assets/img/            profile picture, sidebar art
 assets/icons/          site icons
